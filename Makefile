@@ -20,4 +20,4 @@ $(LIBRARY): $(OBJS)
 	$(AR) $(ARFLAGS) $(BUILD_DIR)/$@ $^
 
 clean:
-	rm -f $(OBJS)
+	rm -rf $(OBJS) $(BUILD_DIR)
